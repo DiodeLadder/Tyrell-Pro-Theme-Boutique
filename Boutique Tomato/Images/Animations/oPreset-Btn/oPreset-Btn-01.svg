@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 30 30" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <path d="M21.5,18C23.985,18 26,20.015 26,22.5C26,24.985 23.985,27 21.5,27L8.5,27C6.015,27 4,24.985 4,22.5C4,20.015 6.015,18 8.5,18L21.5,18ZM8.5,19.05C6.595,19.05 5.05,20.595 5.05,22.5C5.05,24.405 6.595,25.95 8.5,25.95L21.5,25.95C23.405,25.95 24.95,24.405 24.95,22.5C24.95,20.595 23.405,19.05 21.5,19.05L8.5,19.05Z" style="fill:rgb(190,190,190);fill-rule:nonzero;"/>
+    <circle cx="8.5" cy="22.5" r="1.5" style="fill:rgb(190,190,190);"/>
+    <path d="M21,3.974L15.974,9L21,14.026L20.026,15L15,9.974L9.974,15L9,14.026L14.026,9L9,3.974L9.974,3L15,8.026L20.026,3L21,3.974Z" style="fill:rgb(146,231,30);fill-rule:nonzero;"/>
+</svg>
